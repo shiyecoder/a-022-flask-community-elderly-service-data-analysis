@@ -1,0 +1,45 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body, #app { height: 100%; font-family: 'Helvetica Neue', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+
+/* 主色调：专业蓝灰色系，避免紫色和橙色 */
+:root {
+  --primary: #2563EB;
+  --primary-light: #3B82F6;
+  --primary-dark: #1D4ED8;
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+  --info: #6B7280;
+  --bg-page: #F3F4F6;
+  --bg-card: #FFFFFF;
+  --text-primary: #111827;
+  --text-secondary: #6B7280;
+  --border-color: #E5E7EB;
+}
+
+/* Element Plus 覆盖 */
+.el-button--primary { background-color: var(--primary) !important; border-color: var(--primary) !important; }
+.el-button--primary:hover { background-color: var(--primary-light) !important; border-color: var(--primary-light) !important; }
+
+/* 通用页面容器 */
+.page-container {
+  padding: 20px;
+  .page-header {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 16px;
+    .page-title { font-size: 18px; font-weight: 600; color: var(--text-primary); }
+  }
+  .filter-bar {
+    background: var(--bg-card); padding: 16px 20px; border-radius: 8px;
+    margin-bottom: 16px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06);
+  }
+  .table-card {
+    background: var(--bg-card); border-radius: 8px; padding: 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); overflow: hidden;
+  }
+  .pagination-bar { margin-top: 16px; display: flex; justify-content: flex-end; }
+}
+
+/* 表格全局样式 */
+.el-table th.el-table__cell { background-color: #F9FAFB !important; color: #374151; font-weight: 600; }
